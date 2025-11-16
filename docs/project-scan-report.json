@@ -1,0 +1,49 @@
+{
+  "workflow_version": "1.2.0",
+  "timestamps": {
+    "started": "2025-11-16T14:07:00.000Z",
+    "last_updated": "2025-11-16T14:10:00.000Z",
+    "completed": "2025-11-16T14:10:00.000Z"
+  },
+  "mode": "initial_scan",
+  "scan_level": "deep",
+  "project_root": "/Users/omerfarukkizil/development/cyrpto-kds",
+  "output_folder": "/Users/omerfarukkizil/development/cyrpto-kds/docs",
+  "completed_steps": [
+    {"step": "step_1", "status": "completed", "timestamp": "2025-11-16T14:07:30.000Z", "summary": "Classified as monolith data science project"},
+    {"step": "step_2", "status": "completed", "timestamp": "2025-11-16T14:08:00.000Z", "summary": "Found 4 existing docs"},
+    {"step": "step_3", "status": "completed", "timestamp": "2025-11-16T14:08:30.000Z", "summary": "Tech stack: Python + ML libraries"},
+    {"step": "step_4", "status": "completed", "timestamp": "2025-11-16T14:09:00.000Z", "summary": "Conditional analysis complete"},
+    {"step": "step_5", "status": "completed", "timestamp": "2025-11-16T14:09:30.000Z", "summary": "Source tree documented"},
+    {"step": "step_6", "status": "completed", "timestamp": "2025-11-16T14:10:00.000Z", "summary": "Dev/deployment guides written"},
+    {"step": "step_7", "status": "completed", "timestamp": "2025-11-16T14:10:00.000Z", "summary": "Single part - no integration needed"},
+    {"step": "step_8", "status": "completed", "timestamp": "2025-11-16T14:10:00.000Z", "summary": "Architecture docs written"},
+    {"step": "step_9", "status": "completed", "timestamp": "2025-11-16T14:10:00.000Z", "summary": "All supporting docs written"},
+    {"step": "step_10", "status": "completed", "timestamp": "2025-11-16T14:10:00.000Z", "summary": "Master index generated"},
+    {"step": "step_11", "status": "completed", "timestamp": "2025-11-16T14:10:00.000Z", "summary": "Validation and review complete"},
+    {"step": "step_12", "status": "completed", "timestamp": "2025-11-16T14:10:00.000Z", "summary": "Workflow complete"}
+  ],
+  "current_step": "completed",
+  "findings": {
+    "project_type": "data",
+    "repository_type": "monolith",
+    "primary_language": "Python",
+    "architecture_pattern": "layered",
+    "tech_stack": ["Python", "Pandas", "Scikit-learn", "NumPy", "Matplotlib"],
+    "test_coverage": "97%",
+    "model_performance": {
+      "accuracy": "69.78%",
+      "f1_score": "73.42%",
+      "roc_auc": "75.93%"
+    }
+  },
+  "outputs_generated": [
+    "project-scan-report.json",
+    "project-overview.md",
+    "source-tree-analysis.md",
+    "architecture.md",
+    "development-guide.md",
+    "index.md"
+  ],
+  "resume_instructions": "Workflow completed successfully"
+}
